@@ -243,8 +243,8 @@ importers:
         specifier: ^5.1.2
         version: 5.1.2(playwright@1.66.1)(vite@8.3.7(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(vitest@5.1.2)
       chromatic:
-        specifier: ^18.12.2
-        version: 18.12.2
+        specifier: ^19.0.3
+        version: 19.0.3
       eslint-plugin-storybook:
         specifier: ^10.6.2
         version: 10.6.2(eslint@10.12.0(jiti@2.7.0))(typescript@6.0.3)
@@ -2272,6 +2272,22 @@ packages:
 
   chromatic@18.12.2:
     resolution: {integrity: sha512-Jn/4KsSomJuOnhDr6w8DT3xLxB3lzcznKBaAtsNS7SLm0+5QWa2fJsQWsIKV3Qi3CXYl5J7NXsBuPGD6H9TOiA==}
+    engines: {node: '>=22.0.0'}
+    hasBin: true
+    peerDependencies:
+      '@chromatic-com/cypress': ^0.*.* || ^1.0.0
+      '@chromatic-com/playwright': ^0.*.* || ^1.0.0
+      '@chromatic-com/vitest': ^0.*.* || ^1.0.0
+    peerDependenciesMeta:
+      '@chromatic-com/cypress':
+        optional: true
+      '@chromatic-com/playwright':
+        optional: true
+      '@chromatic-com/vitest':
+        optional: true
+
+  chromatic@19.0.3:
+    resolution: {integrity: sha512-PgMMOw6+FG4QVIF6XJ4Wz02SVOJa+su+e0nGlu7Ue0CFuE2GZHchqN1IsKjcpaOgReozVj/kcfN9RV7GlNopdQ==}
     engines: {node: '>=22.0.0'}
     hasBin: true
     peerDependencies:
@@ -5833,6 +5849,10 @@ snapshots:
       readdirp: 5.1.1
 
   chromatic@18.12.2:
+    dependencies:
+      semver: 7.8.5
+
+  chromatic@19.0.3:
     dependencies:
       semver: 7.8.5
 
