@@ -5,6 +5,7 @@ module QueryCounter
 
   # Returns the number of SQL queries that the block sends.
   def count_queries(&)
+    ActiveRecord::Base.connection.clear_query_cache
     count = 0
     counter = lambda do |*, payload|
       count += 1 unless payload[:cached] || IGNORED.include?(payload[:name])
